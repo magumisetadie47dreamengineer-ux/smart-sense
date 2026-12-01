@@ -1,5 +1,5 @@
-import { StoreFront } from "@/components/store-front";
+import { SmartSenseConsole } from "@/components/smart-sense-console";
 
 export default function Home() {
-  return <StoreFront />;
+  return <SmartSenseConsole />;
 }

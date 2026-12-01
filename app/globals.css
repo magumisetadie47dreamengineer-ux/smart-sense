@@ -1,31 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #f6efe2;
-  --paper-deep: #efe4d0;
-  --ink: #1c1410;
-  --muted: #6b574c;
-  --chili: #c23c22;
-  --chili-dark: #9b2e1a;
-  --leaf: #2f5d3a;
-  --gold: #d89a3a;
-  --ticket: #fffaf2;
-  --line: #e2d3bf;
   --font-geist-sans: "Segoe UI", ui-sans-serif, system-ui, sans-serif;
   --font-geist-mono: "Cascadia Mono", ui-monospace, "Segoe UI Mono", monospace;
 }
 
 @theme inline {
-  --color-paper: var(--paper);
-  --color-paper-deep: var(--paper-deep);
-  --color-ink: var(--ink);
-  --color-muted: var(--muted);
-  --color-chili: var(--chili);
-  --color-chili-dark: var(--chili-dark);
-  --color-leaf: var(--leaf);
-  --color-gold: var(--gold);
-  --color-ticket: var(--ticket);
-  --color-line: var(--line);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -34,18 +14,16 @@
   box-sizing: border-box;
 }
 
-html {
-  background: var(--paper);
+html,
+html:has(.ss-app),
+html:has(.ss-app) body {
+  background: #cfc6b4;
+  color: #2a241c;
 }
 
 body {
   min-height: 100%;
   margin: 0;
-  background:
-    radial-gradient(1200px 400px at 10% -10%, #fbe7c6 0%, transparent 55%),
-    radial-gradient(900px 320px at 100% 0%, #f3c9b4 0%, transparent 45%),
-    var(--paper);
-  color: var(--ink);
   font-family: var(--font-sans);
 }
 
@@ -54,48 +32,6 @@ input,
 select,
 textarea {
   font: inherit;
-}
-
-::selection {
-  background: #f4c7b6;
-}
-
-.food-stage {
-  perspective: 1100px;
-}
-
-.food-3d {
-  transform-style: preserve-3d;
-  animation: float-3d 9s ease-in-out infinite;
-  opacity: 0.22;
-}
-
-@media (min-width: 1024px) {
-  .food-3d {
-    opacity: 0.38;
-  }
-}
-
-.food-delay-0 { animation-delay: 0s; }
-.food-delay-2 { animation-delay: 1.2s; }
-.food-delay-3 { animation-delay: 2s; }
-.food-delay-5 { animation-delay: 3.1s; }
-.food-delay-7 { animation-delay: 4.4s; }
-
-@keyframes float-3d {
-  0%,
-  100% {
-    transform: rotateY(-16deg) rotateX(8deg) translateY(0) translateZ(20px);
-  }
-  50% {
-    transform: rotateY(18deg) rotateX(-7deg) translateY(-18px) translateZ(48px);
-  }
-}
-
-html:has(.ss-app),
-html:has(.ss-app) body {
-  background: #cfc6b4;
-  color: #2a241c;
 }
 
 .ss-shell {
